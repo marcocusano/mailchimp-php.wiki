@@ -45,20 +45,21 @@
 
 <img src="https://i.imgur.com/wEUHZfB.png"/>
 <ul>
-    <li>create</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/campaigns#create">create</a></li>
     <li>createFeedback</li>
     <li>createFolder</li>
-    <li>delete</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/campaigns#delete">delete</a></li>
     <li>deleteFeedback</li>
     <li>deleteFolder</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/campaigns#edit">edit</a></li>
     <li>editContent</li>
     <li>editFeedback</li>
     <li>editFolder</li>
-    <li>get</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/campaigns#get">get</a></li>
     <li>getContent</li>
     <li>getFeedback</li>
     <li>getFolders</li>
-    <li>sendChecklist</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/campaigns#sendChecklist">sendChecklist</a></li>
 </ul>
 
 <img src="https://i.imgur.com/KWNfBxv.png"/>
