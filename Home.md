@@ -25,7 +25,7 @@ How to use **`$mailchimp->batches`** functions.
 How to use **`$mailchimp->campaigns`** functions.
 
 ### Connections
-How to use **`$mailchimp->connections`** functions.
+How to use **`$mailchimp->connected_sites`** functions.
 
 ### Conversations
 How to use **`$mailchimp->conversations`** functions.
