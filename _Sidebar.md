@@ -7,8 +7,8 @@
 
 <img src="https://i.imgur.com/YCuD4Ho.png"/>
 <ul>
-    <li>facebook</li>
-    <li>google</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/ads#facebook">facebook</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/ads#google">google</a></li>
 </ul>
 
 <img src="https://i.imgur.com/kwwF3zl.png"/>
