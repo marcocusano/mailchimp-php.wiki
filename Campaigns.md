@@ -13,6 +13,7 @@ $params = array(
     ...
 );
 $mailchimp->campaigns->create($params);
+```
 
 ***
 
