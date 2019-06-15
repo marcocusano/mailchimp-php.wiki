@@ -13,7 +13,7 @@
 
 ***
 
-<img src="https://i.imgur.com/kwwF3zl.png"/>
+<a href="/marcocusano/mailchimp-php/wiki/automations"><img src="https://i.imgur.com/kwwF3zl.png"/></a>
 <ul>
     <li><a href="/marcocusano/mailchimp-php/wiki/automations#archive">archive</a></li>
     <li><a href="/marcocusano/mailchimp-php/wiki/automations#create">create</a></li>
@@ -33,7 +33,7 @@
 
 ***
 
-<img src="https://i.imgur.com/8bcRn6k.png"/>
+<a href="/marcocusano/mailchimp-php/wiki/batches"><img src="https://i.imgur.com/8bcRn6k.png"/></a>
 <ul>
     <li><a href="/marcocusano/mailchimp-php/wiki/batches#createOperation">createOperation</a></li>
     <li>createWebHook</li>
@@ -47,7 +47,7 @@
 
 ***
 
-<img src="https://i.imgur.com/wEUHZfB.png"/>
+<a href="/marcocusano/mailchimp-php/wiki/campaigns"><img src="https://i.imgur.com/wEUHZfB.png"/></a>
 <ul>
     <li><a href="/marcocusano/mailchimp-php/wiki/campaigns#create">create</a></li>
     <li>createFeedback</li>
@@ -96,6 +96,19 @@ Under Development
 <img src="https://i.imgur.com/kOWBnxw.png"/>
 <ul>
     <li>create</li>
+    <li>delete</li>
+    <li>edit</li>
+    <li>get</li>
+    <li>getContent</li>
+    <li>publish</li>
+    <li>unpublish</li>
+</ul>
+
+***
+
+<a href="/marcocusano/mailchimp-php/wiki/lists"><img src="https://i.imgur.com/MpHkqCo.png"/></a>
+<ul>
+    <li>create</li>
     <li>createMember/subscribe</li>
     <li>createMemberNote</li>
     <li>createMemberTag</li>
@@ -125,19 +138,6 @@ Under Development
     <li>getMergeFields</li>
     <li>getSegments</li>
     <li>getSignup</li>
-</ul>
-
-***
-
-<img src="https://i.imgur.com/MpHkqCo.png"/>
-<ul>
-    <li>create</li>
-    <li>delete</li>
-    <li>edit</li>
-    <li>get</li>
-    <li>getContent</li>
-    <li>publish</li>
-    <li>unpublish</li>
 </ul>
 
 ***
