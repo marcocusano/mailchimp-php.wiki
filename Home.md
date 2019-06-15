@@ -27,13 +27,13 @@ How to use **`$mailchimp->campaigns`** functions.
 ### Connections
 How to use **`$mailchimp->connected_sites`** functions.
 
-### Conversations
+### [Conversations](/marcocusano/mailchimp-php/wiki/conversations)
 How to use **`$mailchimp->conversations`** functions.
 
 ### E-Commerce Store (Under development)
 How to use **`$mailchimp->ecommerce`** functions.
 
-### Landing pages
+### [Landing pages](/marcocusano/mailchimp-php/wiki/landings)
 How to use **`$mailchimp->landings`** functions.
 
 ### [List & Audiences](/marcocusano/mailchimp-php/wiki/lists)
