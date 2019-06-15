@@ -78,11 +78,11 @@
 
 ***
 
-<img src="https://i.imgur.com/KCgx4C0.png"/>
+<a href="/marcocusano/mailchimp-php/wiki/conversations"><img src="https://i.imgur.com/KCgx4C0.png"/></a>
 <ul>
-    <li>createMessage</li>
-    <li>get</li>
-    <li>getMessages</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/conversations#createMessage">createMessage</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/conversations#get">get</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/conversations#getMessages">getMessages</a></li>
 </ul>
 
 ***
