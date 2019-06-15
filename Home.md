@@ -12,16 +12,16 @@ You will never need to specify endpoints, just call functions to get all the inf
 
 # Resources
 
-### Advertising
+### [Advertising](/marcocusano/mailchimp-php/wiki/ads)
 How to use **`$mailchimp->ads`** functions.
 
-### Automations
+### [Automations](/marcocusano/mailchimp-php/wiki/automations)
 How to use **`$mailchimp->automations`** functions.
 
-### Batches
+### [Batches](/marcocusano/mailchimp-php/wiki/batches)
 How to use **`$mailchimp->batches`** functions.
 
-### Campaigns
+### [Campaigns](/marcocusano/mailchimp-php/wiki/campaigns)
 How to use **`$mailchimp->campaigns`** functions.
 
 ### Connections
@@ -36,7 +36,7 @@ How to use **`$mailchimp->ecommerce`** functions.
 ### Landing pages
 How to use **`$mailchimp->landings`** functions.
 
-### List & Audiences
+### [List & Audiences](/marcocusano/mailchimp-php/wiki/lists)
 How to use **`$mailchimp->lists`** functions.
 
 ### Search
