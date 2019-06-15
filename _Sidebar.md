@@ -109,13 +109,13 @@ Under Development
 <a href="/marcocusano/mailchimp-php/wiki/lists"><img src="https://i.imgur.com/MpHkqCo.png"/></a>
 <ul>
     <li><a href="/marcocusano/mailchimp-php/wiki/lists#create">create</a></li>
-    <li>createMember/subscribe</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/lists#subscribe">createMember/subscribe</a></li>
     <li>createMemberNote</li>
     <li>createMemberTag</li>
     <li>createSegment</li>
     <li>createSignup</li>
     <li><a href="/marcocusano/mailchimp-php/wiki/lists#delete">delete</a></li>
-    <li>deleteMember/Unsubscribe</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/lists#unsubscribe">deleteMember/Unsubscribe</a></li>
     <li>deleteMemberPermanently</li>
     <li>deleteMemberNote</li>
     <li>deleteMergeField</li>
