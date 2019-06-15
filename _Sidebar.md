@@ -1,3 +1,10 @@
+<img src="https://i.imgur.com/hMmssbj.png"/>
+<ul>
+    <li><a href="/marcocusano/mailchimp-php/wiki#introduction">Introduction</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki#legal">Legal</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki#references">References</a></li>
+</ul>
+
 <img src="https://i.imgur.com/YCuD4Ho.png"/>
 <ul>
     <li>facebook</li>
@@ -91,12 +98,18 @@ Under Development
     <li>editMemberTag</li>
     <li>editMergeField</li>
     <li>editSegment</li>
-    <li>editSegment</li>
-    <li>editSegment</li>
-    <li>editSegment</li>
-    <li>editSegment</li>
-    <li>editSegment</li>
-    <li>editSegment</li>
+    <li>get</li>
+    <li>getAbuse</li>
+    <li>getActivity</li>
+    <li>getClients</li>
+    <li>getGrowthHistory</li>
+    <li>getLocations</li>
+    <li>getMembers</li>
+    <li>getMemberNotes</li>
+    <li>getMemberTags</li>
+    <li>getMergeFields</li>
+    <li>getSegments</li>
+    <li>getSignup</li>
 </ul>
 
 <img src="https://i.imgur.com/MpHkqCo.png"/>
