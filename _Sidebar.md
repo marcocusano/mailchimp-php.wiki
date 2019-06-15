@@ -31,6 +31,8 @@
     <li>startEmail</li>
 </ul>
 
+***
+
 <img src="https://i.imgur.com/8bcRn6k.png"/>
 <ul>
     <li><a href="/marcocusano/mailchimp-php/wiki/batches#createOperation">createOperation</a></li>
@@ -42,6 +44,8 @@
     <li><a href="/marcocusano/mailchimp-php/wiki/batches#getOperations">getOperations</a></li>
     <li>getWebHooks</li>
 </ul>
+
+***
 
 <img src="https://i.imgur.com/wEUHZfB.png"/>
 <ul>
@@ -62,6 +66,8 @@
     <li><a href="/marcocusano/mailchimp-php/wiki/campaigns#sendChecklist">sendChecklist</a></li>
 </ul>
 
+***
+
 <img src="https://i.imgur.com/KWNfBxv.png"/>
 <ul>
     <li>create</li>
@@ -70,6 +76,8 @@
     <li>get</li>
 </ul>
 
+***
+
 <img src="https://i.imgur.com/KCgx4C0.png"/>
 <ul>
     <li>createMessage</li>
@@ -77,9 +85,13 @@
     <li>getMessages</li>
 </ul>
 
+***
+
 <img src="https://i.imgur.com/rBEznd3.png"/>
 
 Under Development
+
+***
 
 <img src="https://i.imgur.com/kOWBnxw.png"/>
 <ul>
@@ -115,6 +127,8 @@ Under Development
     <li>getSignup</li>
 </ul>
 
+***
+
 <img src="https://i.imgur.com/MpHkqCo.png"/>
 <ul>
     <li>create</li>
@@ -126,11 +140,15 @@ Under Development
     <li>unpublish</li>
 </ul>
 
+***
+
 <img src="https://i.imgur.com/ARQLDrO.png"/>
 <ul>
     <li>campaigns</li>
     <li>members</li>
 </ul>
+
+***
 
 <img src="https://i.imgur.com/n3JcTzU.png"/>
 
