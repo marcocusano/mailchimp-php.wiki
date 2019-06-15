@@ -11,6 +11,8 @@
     <li><a href="/marcocusano/mailchimp-php/wiki/ads#google">google</a></li>
 </ul>
 
+***
+
 <img src="https://i.imgur.com/kwwF3zl.png"/>
 <ul>
     <li>archive</li>
