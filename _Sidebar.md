@@ -15,19 +15,19 @@
 
 <img src="https://i.imgur.com/kwwF3zl.png"/>
 <ul>
-    <li>archive</li>
-    <li>create</li>
-    <li>createQueue</li>
-    <li>deleteEmail</li>
-    <li>deleteSubscriber</li>
-    <li>edit</li>
-    <li>get</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#archive">archive</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#create">create</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#createQueue">createQueue</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#deleteEmail">deleteEmail</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#deleteSubscriber">deleteSubscriber</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#edit">edit</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#get">get</a></li>
     <li>getEmails</li>
     <li>getQueue</li>
     <li>getRemovedSubscriber</li>
-    <li>pause</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#pause">pause</a></li>
     <li>pauseEmail</li>
-    <li>start</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/automations#start">start</a></li>
     <li>startEmail</li>
 </ul>
 
