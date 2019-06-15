@@ -29,7 +29,7 @@ $mailchimp->landings->delete("PAGE_ID");
 ## edit
 Update a landing page.
 
-```
+```PHP
 $params = array( ... );
 $mailchimp->landings->edit("PAGE_ID", $params);
 ```
@@ -39,7 +39,7 @@ $mailchimp->landings->edit("PAGE_ID", $params);
 ## get
 Get all landing pages: 	No Summary or get information about a specific page.
 
-```
+```PHP
 // Send PAGE_ID to get a specific page instead of a list of landing pages.
 $mailchimp->landings->get("PAGE_ID");
 ```
