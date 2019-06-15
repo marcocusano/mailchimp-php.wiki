@@ -33,13 +33,13 @@
 
 <img src="https://i.imgur.com/8bcRn6k.png"/>
 <ul>
-    <li>createOperation</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/batches#createOperation">createOperation</a></li>
     <li>createWebHook</li>
-    <li>deleteOperation</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/batches#deleteOperation">deleteOperation</a></li>
     <li>deleteWebHook</li>
     <li>deleteSubscriber</li>
     <li>editWebHook</li>
-    <li>getOperations</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/batches#getOperations">getOperations</a></li>
     <li>getWebHooks</li>
 </ul>
 
