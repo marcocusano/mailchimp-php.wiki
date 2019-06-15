@@ -11,24 +11,111 @@
     <li>createQueue</li>
     <li>deleteEmail</li>
     <li>deleteSubscriber</li>
-    <li>create</li>
-    <li>create</li>
-    <li>create</li>
-    <li>create</li>
-
+    <li>edit</li>
+    <li>get</li>
+    <li>getEmails</li>
+    <li>getQueue</li>
+    <li>getRemovedSubscriber</li>
+    <li>pause</li>
+    <li>pauseEmail</li>
+    <li>start</li>
+    <li>startEmail</li>
 </ul>
 
-<img src="https://i.imgur.com/hOnzWeR.png"/>
+<img src="https://i.imgur.com/8bcRn6k.png"/>
+<ul>
+    <li>createOperation</li>
+    <li>createWebHook</li>
+    <li>deleteOperation</li>
+    <li>deleteWebHook</li>
+    <li>deleteSubscriber</li>
+    <li>editWebHook</li>
+    <li>getOperations</li>
+    <li>getWebHooks</li>
+</ul>
 
-<img src="https://i.imgur.com/hOnzWeR.png"/>
+<img src="https://i.imgur.com/wEUHZfB.png"/>
+<ul>
+    <li>create</li>
+    <li>createFeedback</li>
+    <li>createFolder</li>
+    <li>delete</li>
+    <li>deleteFeedback</li>
+    <li>deleteFolder</li>
+    <li>editContent</li>
+    <li>editFeedback</li>
+    <li>editFolder</li>
+    <li>get</li>
+    <li>getContent</li>
+    <li>getFeedback</li>
+    <li>getFolders</li>
+    <li>sendChecklist</li>
+</ul>
 
-<img src="https://i.imgur.com/hOnzWeR.png"/>
+<img src="https://i.imgur.com/KWNfBxv.png"/>
+<ul>
+    <li>create</li>
+    <li>delete</li>
+    <li>edit</li>
+    <li>get</li>
+</ul>
+
+<img src="https://i.imgur.com/KCgx4C0.png"/>
+<ul>
+    <li>createMessage</li>
+    <li>get</li>
+    <li>getMessages</li>
+</ul>
 
 <img src="https://i.imgur.com/rBEznd3.png"/>
 
 Under Development
 
-<img src="https://i.imgur.com/hOnzWeR.png"/>
-<img src="https://i.imgur.com/hOnzWeR.png"/>
-<img src="https://i.imgur.com/hOnzWeR.png"/>
-<img src="https://i.imgur.com/hOnzWeR.png"/>
+<img src="https://i.imgur.com/kOWBnxw.png"/>
+<ul>
+    <li>create</li>
+    <li>createMember/subscribe</li>
+    <li>createMemberNote</li>
+    <li>createMemberTag</li>
+    <li>createSegment</li>
+    <li>createSignup</li>
+    <li>delete</li>
+    <li>deleteMember/Unsubscribe</li>
+    <li>deleteMemberPermanently</li>
+    <li>deleteMemberNote</li>
+    <li>deleteMergeField</li>
+    <li>deleteSegment</li>
+    <li>edit</li>
+    <li>editMember</li>
+    <li>editMemberNote</li>
+    <li>editMemberTag</li>
+    <li>editMergeField</li>
+    <li>editSegment</li>
+    <li>editSegment</li>
+    <li>editSegment</li>
+    <li>editSegment</li>
+    <li>editSegment</li>
+    <li>editSegment</li>
+    <li>editSegment</li>
+</ul>
+
+<img src="https://i.imgur.com/MpHkqCo.png"/>
+<ul>
+    <li>create</li>
+    <li>delete</li>
+    <li>edit</li>
+    <li>get</li>
+    <li>getContent</li>
+    <li>publish</li>
+    <li>unpublish</li>
+</ul>
+
+<img src="https://i.imgur.com/ARQLDrO.png"/>
+<ul>
+    <li>campaigns</li>
+    <li>members</li>
+</ul>
+
+<img src="https://i.imgur.com/n3JcTzU.png"/>
+
+Under Development
