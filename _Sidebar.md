@@ -93,40 +93,40 @@ Under Development
 
 ***
 
-<img src="https://i.imgur.com/kOWBnxw.png"/>
+<a href="/marcocusano/mailchimp-php/wiki/landings"><img src="https://i.imgur.com/kOWBnxw.png"/></a>
 <ul>
-    <li>create</li>
-    <li>delete</li>
-    <li>edit</li>
-    <li>get</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/landings#create">create</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/landings#delete">delete</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/landings#edit">edit</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/landings#get">get</a></li>
     <li>getContent</li>
-    <li>publish</li>
-    <li>unpublish</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/landings#publish">publish</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/landings#unpublish">unpublish</a></li>
 </ul>
 
 ***
 
 <a href="/marcocusano/mailchimp-php/wiki/lists"><img src="https://i.imgur.com/MpHkqCo.png"/></a>
 <ul>
-    <li>create</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/lists#create">create</a></li>
     <li>createMember/subscribe</li>
     <li>createMemberNote</li>
     <li>createMemberTag</li>
     <li>createSegment</li>
     <li>createSignup</li>
-    <li>delete</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/lists#delete">delete</a></li>
     <li>deleteMember/Unsubscribe</li>
     <li>deleteMemberPermanently</li>
     <li>deleteMemberNote</li>
     <li>deleteMergeField</li>
     <li>deleteSegment</li>
-    <li>edit</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/lists#edit">edit</a></li>
     <li>editMember</li>
     <li>editMemberNote</li>
     <li>editMemberTag</li>
     <li>editMergeField</li>
     <li>editSegment</li>
-    <li>get</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/lists#get">get</a></li>
     <li>getAbuse</li>
     <li>getActivity</li>
     <li>getClients</li>
@@ -142,10 +142,10 @@ Under Development
 
 ***
 
-<img src="https://i.imgur.com/ARQLDrO.png"/>
+<a href="/marcocusano/mailchimp-php/wiki/search"><img src="https://i.imgur.com/ARQLDrO.png"/></a>
 <ul>
-    <li>campaigns</li>
-    <li>members</li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/search#campaigns">campaigns</a></li>
+    <li><a href="/marcocusano/mailchimp-php/wiki/search#members">members</a></li>
 </ul>
 
 ***
