@@ -39,7 +39,7 @@ How to use **`$mailchimp->landings`** functions.
 ### [List & Audiences](/marcocusano/mailchimp-php/wiki/lists)
 How to use **`$mailchimp->lists`** functions.
 
-### Search
+### [Search](/marcocusano/mailchimp-php/wiki/search)
 How to use **`$mailchimp->search`** functions.
 
 ### WebHooks (Under Development)
